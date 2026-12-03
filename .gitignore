@@ -1,0 +1,26 @@
+*.iml
+.gradle
+.kotlin/
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deviceManager.xml
+/.idea/deploymentTargetSelector.xml
+.DS_Store
+/build
+/app/release/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local encryption key (do not commit secrets)
+/key/remote_config_key.json
+
+# Android signing keystore (private key)
+*.jks
+/signing.properties

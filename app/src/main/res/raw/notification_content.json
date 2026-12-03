@@ -1,0 +1,511 @@
+{
+    "contents":  [
+                     {
+                         "Title":  "Give Your Phone a Fresh Start",
+                         "Content":  "Free up space, review app activity, and check your device in one place.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Dale un nuevo comienzo a tu tel茅fono",
+                                                      "content":  "Libera espacio, revisa la actividad de tus apps y consulta tu dispositivo desde un solo lugar.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/home",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Storage Looking Tight?",
+                         "Content":  "Open your cleanup tools and make room for what matters most.",
+                         "Button":  "Go",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "驴Te queda poco espacio?",
+                                                      "content":  "Abre tus herramientas de limpieza y deja espacio para lo que m谩s importa.",
+                                                      "button":  "Ir"
+                                                  }
+                                       },
+                         "Route":  "/home",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Your Phone\u0027s Health Check",
+                         "Content":  "Review storage, apps, sound, and battery before small issues become bigger ones.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Revisa el estado de tu tel茅fono",
+                                                      "content":  "Revisa el almacenamiento, las apps, el sonido y la bater铆a antes de que los peque帽os problemas empeoren.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/home",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "1.2 GB of Junk Files Found",
+                         "Content":  "Clear temporary files and cache now to get your storage back.",
+                         "Button":  "Scan",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Encontramos 1.2 GB de archivos basura",
+                                                      "content":  "Elimina ahora los archivos temporales y la cach茅 para recuperar espacio de almacenamiento.",
+                                                      "button":  "Escanear"
+                                                  }
+                                       },
+                         "Route":  "/junkClean",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Your Cache Is Piling Up",
+                         "Content":  "A quick scan can uncover files that may be slowing down your phone.",
+                         "Button":  "Scan",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "La cach茅 se est谩 acumulando",
+                                                      "content":  "Un escaneo r谩pido puede encontrar archivos que podr铆an estar haciendo m谩s lento tu tel茅fono.",
+                                                      "button":  "Escanear"
+                                                  }
+                                       },
+                         "Route":  "/junkClean",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Make Room in One Tap",
+                         "Content":  "Remove unnecessary files and keep your storage under control.",
+                         "Button":  "Clean",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Libera espacio con un solo toque",
+                                                      "content":  "Elimina archivos innecesarios y mant茅n tu almacenamiento bajo control.",
+                                                      "button":  "Limpiar"
+                                                  }
+                                       },
+                         "Route":  "/junkClean",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "6 Apps Haven\u0027t Been Opened in 30 Days",
+                         "Content":  "Review them and uninstall the ones you no longer need.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "No has abierto 6 apps en 30 d铆as",
+                                                      "content":  "Rev铆salas y desinstala las que ya no necesitas.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/appUsage",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "See What\u0027s Eating Your Time",
+                         "Content":  "Check your daily app activity and understand your usage habits.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Descubre qu茅 apps te quitan m谩s tiempo",
+                                                      "content":  "Revisa tu actividad diaria en las apps y conoce mejor tus h谩bitos de uso.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/appUsage",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Take Back Control of Your Apps",
+                         "Content":  "Spot rarely used apps and decide which ones are worth keeping.",
+                         "Button":  "Go",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Recupera el control de tus apps",
+                                                      "content":  "Detecta las apps que casi no usas y decide cu谩les vale la pena conservar.",
+                                                      "button":  "Ir"
+                                                  }
+                                       },
+                         "Route":  "/appUsage",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Muffled Sound? Fix It Fast",
+                         "Content":  "Run a quick speaker cleaning to help restore clearer audio.",
+                         "Button":  "Go",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "驴El sonido se oye apagado? Soluci贸nalo r谩pido",
+                                                      "content":  "Haz una limpieza r谩pida del altavoz para recuperar un sonido m谩s claro.",
+                                                      "button":  "Ir"
+                                                  }
+                                       },
+                         "Route":  "/speakerCleaner",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Dust Could Be Blocking Your Speaker",
+                         "Content":  "Use our safe cleaning tool to help loosen dust and lint.",
+                         "Button":  "Go",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "El polvo podr铆a estar bloqueando tu altavoz",
+                                                      "content":  "Usa nuestra herramienta de limpieza segura para ayudar a desprender el polvo y las pelusas.",
+                                                      "button":  "Ir"
+                                                  }
+                                       },
+                         "Route":  "/speakerCleaner",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Clear Sound in One Tap",
+                         "Content":  "Clean your speaker and enjoy clearer music, videos, and calls.",
+                         "Button":  "Go",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Sonido m谩s claro con un solo toque",
+                                                      "content":  "Limpia el altavoz y disfruta de m煤sica, videos y llamadas m谩s n铆tidos.",
+                                                      "button":  "Ir"
+                                                  }
+                                       },
+                         "Route":  "/speakerCleaner",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Check Your Device in Seconds",
+                         "Content":  "View your phone model, system version, and hardware information.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Consulta tu dispositivo en segundos",
+                                                      "content":  "Consulta el modelo de tu tel茅fono, la versi贸n del sistema y la informaci贸n del hardware.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/deviceInfo",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Is Your Phone Up to Date?",
+                         "Content":  "Review your system version and essential device details.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "驴Tu tel茅fono est谩 actualizado?",
+                                                      "content":  "Revisa la versi贸n del sistema y los detalles esenciales de tu dispositivo.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/deviceInfo",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Know What\u0027s Inside Your Phone",
+                         "Content":  "See important hardware and software details whenever you need them.",
+                         "Button":  "Go",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Conoce mejor tu tel茅fono",
+                                                      "content":  "Consulta los detalles importantes del hardware y el software cuando los necesites.",
+                                                      "button":  "Ir"
+                                                  }
+                                       },
+                         "Route":  "/deviceInfo",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Battery Health Check Ready",
+                         "Content":  "View your battery condition, temperature, and current status.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Tu bater铆a est谩 lista para una revisi贸n",
+                                                      "content":  "Consulta el estado, la temperatura y la situaci贸n actual de tu bater铆a.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/batteryInfo",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Battery at 50%? Check Its Status",
+                         "Content":  "See your battery temperature, condition, and recent power usage.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "驴Bater铆a al 50 %? Revisa su estado",
+                                                      "content":  "Consulta la temperatura, el estado y el consumo reciente de energ铆a de tu bater铆a.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/batteryInfo",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Your Battery Is Working Hard",
+                         "Content":  "Review battery details and learn more about your phone\u0027s power usage.",
+                         "Button":  "Go",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Tu bater铆a est谩 trabajando mucho",
+                                                      "content":  "Revisa los detalles de la bater铆a y descubre m谩s sobre el consumo de energ铆a de tu tel茅fono.",
+                                                      "button":  "Ir"
+                                                  }
+                                       },
+                         "Route":  "/batteryInfo",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "All Your Files in One Place",
+                         "Content":  "Browse your photos, videos, and other files from a single screen.",
+                         "Button":  "Go",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Todos tus archivos en un solo lugar",
+                                                      "content":  "Explora tus fotos, videos y otros archivos desde una sola pantalla.",
+                                                      "button":  "Ir"
+                                                  }
+                                       },
+                         "Route":  "/fileManager",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Find What You Need Faster",
+                         "Content":  "Browse, sort, and manage your content with less effort.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Encuentra lo que necesitas m谩s r谩pido",
+                                                      "content":  "Explora, ordena y gestiona tu contenido f谩cilmente.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/fileManager",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Your Files Are Taking Up Room",
+                         "Content":  "Open the file manager to see what\u0027s using your storage.",
+                         "Button":  "Go",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Tus archivos est谩n ocupando espacio",
+                                                      "content":  "Abre el administrador de archivos para ver qu茅 est谩 usando tu almacenamiento.",
+                                                      "button":  "Ir"
+                                                  }
+                                       },
+                         "Route":  "/fileManager",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "25 Screenshots Ready to Clean Up",
+                         "Content":  "Keep what matters and remove the screenshots you no longer need.",
+                         "Button":  "Clean",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Hay 25 capturas listas para limpiar",
+                                                      "content":  "Conserva lo importante y elimina las capturas de pantalla que ya no necesitas.",
+                                                      "button":  "Limpiar"
+                                                  }
+                                       },
+                         "Route":  "/managePhotos",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Photo Clutter Alert",
+                         "Content":  "Find old, blurry, or duplicate photos taking over your gallery.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Alerta de desorden en tus fotos",
+                                                      "content":  "Encuentra fotos antiguas, borrosas o duplicadas que est谩n llenando tu galer铆a.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/managePhotos",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Free Space Without Losing Memories",
+                         "Content":  "Review your photo collection and remove only what you don\u0027t want.",
+                         "Button":  "Clean",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Libera espacio sin perder tus recuerdos",
+                                                      "content":  "Revisa tu colecci贸n de fotos y elimina solo lo que ya no quieres conservar.",
+                                                      "button":  "Limpiar"
+                                                  }
+                                       },
+                         "Route":  "/managePhotos",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "4.5 GB Used by Large Videos",
+                         "Content":  "Review your biggest videos and free up space for new memories.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Los videos grandes est谩n usando 4.5 GB",
+                                                      "content":  "Revisa tus videos m谩s pesados y libera espacio para nuevos recuerdos.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/manageVideos",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Your Video Folder Needs a Review",
+                         "Content":  "Sort your videos by size and find clips you may no longer need.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Tu carpeta de videos necesita una revisi贸n",
+                                                      "content":  "Ordena tus videos por tama帽o y encuentra los que quiz谩 ya no necesitas.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/manageVideos",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Keep the Good, Delete the Rest",
+                         "Content":  "Clean up unnecessary copies and make more room on your phone.",
+                         "Button":  "Clean",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Conserva lo importante y elimina el resto",
+                                                      "content":  "Limpia las copias innecesarias y deja m谩s espacio en tu tel茅fono.",
+                                                      "button":  "Limpiar"
+                                                  }
+                                       },
+                         "Route":  "/manageVideos",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Your Largest Files Are Taking Over",
+                         "Content":  "Find the biggest files on your phone before storage becomes a problem.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Tus archivos m谩s grandes est谩n ocupando demasiado espacio",
+                                                      "content":  "Encuentra los archivos m谩s pesados de tu tel茅fono antes de que el almacenamiento se convierta en un problema.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/manageLargeFiles",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Find Your Biggest Space Hogs",
+                         "Content":  "Sort files by size and quickly see what is using the most storage.",
+                         "Button":  "Check",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Encuentra lo que m谩s espacio ocupa",
+                                                      "content":  "Ordena los archivos por tama帽o y descubre r谩pidamente qu茅 est谩 usando m谩s almacenamiento.",
+                                                      "button":  "Revisar"
+                                                  }
+                                       },
+                         "Route":  "/manageLargeFiles",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Free Up Gigabytes Today",
+                         "Content":  "Remove large files you no longer need and get valuable storage back.",
+                         "Button":  "Clean",
+                         "Languages":  {
+                                           "es":  {
+                                                      "title":  "Libera gigabytes hoy",
+                                                      "content":  "Elimina los archivos grandes que ya no necesitas y recupera espacio valioso.",
+                                                      "button":  "Limpiar"
+                                                  }
+                                       },
+                         "Route":  "/manageLargeFiles",
+                         "Scenes":  [
+                                        "*"
+                                    ]
+                     },
+                     {
+                         "Title":  "Photos cleaned",
+                         "Content":  "Tap to review more files.",
+                         "Button":  "Check",
+                         "Route":  "/managePhotos",
+                         "Scenes":  [
+                                        "delete_photos"
+                                    ]
+                     },
+                     {
+                         "Title":  "Videos cleaned",
+                         "Content":  "Open your video manager to continue.",
+                         "Button":  "Check",
+                         "Route":  "/manageVideos",
+                         "Scenes":  [
+                                        "delete_videos"
+                                    ]
+                     },
+                     {
+                         "Title":  "Files cleaned",
+                         "Content":  "Check what else can be cleaned.",
+                         "Button":  "Check",
+                         "Route":  "/manageLargeFiles",
+                         "Scenes":  [
+                                        "delete_files"
+                                    ]
+                     }
+                 ]
+}

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_notification_action_1" translatable="false">Clean</string>
+    <string name="common_notification_action_2" translatable="false">File</string>
+    <string name="common_notification_action_3" translatable="false">App</string>
+    <string name="common_notification_action_4" translatable="false">Battery</string>
+</resources>
